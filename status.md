@@ -9,7 +9,7 @@
 | 3. HTML 생성 | ✅ 완료 | `docs/index.html` 하나(약 11KB), 인라인 CSS·SVG. 헤드리스 Chrome으로 화면 확인 |
 | 4. 검산 | ✅ 완료 | `도구/verify.py`(openpyxl만 사용해 따로 계산) — 11-24, 11-10 모두 불일치 0건 |
 | 5. git 초기화·첫 커밋 | ✅ 완료 | 브랜치 main, 커밋 7965aad (8개 파일). `데이터/` 제외 확인, 비밀값 검색 0건 |
-| 6. GitHub Pages 공개 | 🔄 진행 중 | 공개 저장소 https://github.com/jiminxchris/hd-daily-dashboard 생성·push 완료. Pages 설정은 아직 안 함 |
+| 6. GitHub Pages 공개 | ✅ 완료 | 저장소 https://github.com/jiminxchris/hd-daily-dashboard (공개) · 대시보드 https://jiminxchris.github.io/hd-daily-dashboard/ (main /docs, HTTP 200, 로컬 docs/index.html과 내용 동일) |
 
 ## 검산 결과 (2026-11-24)
 `python 도구/verify.py 2026-11-24` — 라인 3개 + 전체 × 7개 항목 = 28개 값이 모두 일치한다.
@@ -31,3 +31,4 @@
 - 2026-12-14: 사용자 확인. 차주계획 제외, Q2~Q5 제안대로 확정, plan 승인.
 - 2026-12-14: 중복 로트는 첫 행만 집계, 가상 데이터로 확인, 저장소 이름은 hd-daily-dashboard.
 - 2026-12-14: 2~4단계 완료.
+- 2026-12-14: 5·6단계 완료. gh 로그인(jiminxchris), `gh auth setup-git`, 공개 저장소 생성·push, Pages 켬.
