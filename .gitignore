@@ -1,0 +1,12 @@
+# 원본 데이터는 저장소에 올리지 않는다
+데이터/
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+
+# 엑셀 임시 파일, 비밀값
+~$*.xlsx
+.env
+.claude/settings.local.json
